@@ -1,0 +1,11 @@
+# virtual environment
+venv/
+.env
+
+# python cache
+__pycache__/
+*.pyc
+
+# output files
+research_output.txt
+outputs/
